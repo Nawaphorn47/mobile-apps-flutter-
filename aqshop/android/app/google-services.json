@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "464395940345",
+    "project_id": "aqshop-4091b",
+    "storage_bucket": "aqshop-4091b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464395940345:android:bcb7cc85002d946b688d28",
+        "android_client_info": {
+          "package_name": "com.example.aqshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcFMw71nGLwWaJnrlvGAUwefXamKAeAM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "518468950849",
+    "project_id": "flutterfirebaseeducated-54b46",
+    "storage_bucket": "flutterfirebaseeducated-54b46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518468950849:android:7387093bb83fda42c85fc0",
+        "android_client_info": {
+          "package_name": "com.example.electricity_payment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW2ddqiL7qL6_Sl47FUpstcgceIHUM3Fk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

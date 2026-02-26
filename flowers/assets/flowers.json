@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Rose",
+    "scientificName": "Rosa",
+    "family": "Rosaceae",
+    "origin": "Asia",
+    "image": "assets/rose.jpg"
+  },
+  {
+    "name": "Tulip",
+    "scientificName": "Tulipa",
+    "family": "Liliaceae",
+    "origin": "Central Asia",
+    "image": "assets/tulip.jpg"
+  },
+  {
+    "name": "Sunflower",
+    "scientificName": "Helianthus",
+    "family": "Asteraceae",
+    "origin": "North America",
+    "image": "assets/sunflower.jpg"
+  }
+]

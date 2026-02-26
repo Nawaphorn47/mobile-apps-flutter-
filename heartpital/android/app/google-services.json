@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092574592418",
+    "project_id": "heartpital-3967d",
+    "storage_bucket": "heartpital-3967d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092574592418:android:23a30665ec8a08549d86fb",
+        "android_client_info": {
+          "package_name": "com.example.heartpital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9a0JUzefD-EN7KkFCqIhGjy3cV-1mRAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
